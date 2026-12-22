@@ -1,31 +1,31 @@
 symbol,name,ldcp,current,change,change_pct,idx_weight,idx_point,volume,freefloat_m,market_cap_m
-ATRL,Attock Refinery Limited,"1,218.69","1,219.20",0.51,0.04%,1.49,0.43,"118,382",43.0,51995.0
-BAFL,Bank Alfalah Limited,56.87,56.74,-0.13,-0.23%,2.3,-3.66,"1,030,295",1419.0,80540.0
-BOP,The Bank of Punjab,29.80,29.64,-0.16,-0.54%,1.17,-4.39,"2,930,595",1382.0,40966.0
-DGKC,D.G. Khan Cement Company Limited,186.25,186.48,0.23,0.12%,1.17,1.0,"1,534,216",219.0,40850.0
-EFERT,Engro Fertilizers Limited,193.00,192.50,-0.50,-0.26%,3.31,-5.97,"89,868",601.0,115670.0
-ENGROH,Engro Holdings Limited,264.05,263.20,-0.85,-0.32%,6.8,-15.24,"697,863",903.0,237715.0
-FATIMA,Fatima Fertilizer Company Limited,141.67,140.00,-1.67,-1.18%,1.26,-10.44,"660,890",315.0,44100.0
-FCCL,Fauji Cement Company Limited,52.16,52.50,0.34,0.65%,1.29,5.8,"7,323,811",858.0,45071.0
-FFC,Fauji Fertilizer Company Limited,539.51,536.90,-2.61,-0.48%,12.15,-41.02,"276,063",791.0,424936.0
-HBL,Habib Bank Limited,302.02,301.00,-1.02,-0.34%,5.05,-11.88,"93,988",587.0,176609.0
-HUBC,The Hub Power Company Limited,200.49,199.50,-0.99,-0.49%,5.55,-19.12,"550,340",973.0,194087.0
-KEL,K-Electric Limited,6.04,6.03,-0.01,-0.17%,0.48,-0.55,"20,182,528",2762.0,16652.0
-LUCKXD,Lucky Cement Limited,408.24,407.91,-0.33,-0.08%,5.13,-2.88,"297,134",440.0,179276.0
-MARI,Mari Energies Limited,642.42,641.50,-0.92,-0.14%,4.4,-4.39,"231,177",240.0,154040.0
-MCB,MCB Bank Limited,385.59,385.50,-0.09,-0.02%,4.57,-0.74,"363,119",415.0,159894.0
-MEBL,Meezan Bank Limited,550.10,550.00,-0.10,-0.02%,7.08,-0.89,"61,461",450.0,247576.0
-MLCF,Maple Leaf Cement Factory Limited,90.90,91.25,0.35,0.39%,1.23,3.28,"6,858,958",471.0,43016.0
-NBP,National Bank of Pakistan,162.01,161.39,-0.62,-0.38%,2.35,-6.28,"746,625",510.0,82330.0
-NRL,National Refinery Limited,641.77,641.00,-0.77,-0.12%,0.48,-0.4,"882,689",26.0,16868.0
-OGDCXD,Oil & Gas Development Company Limited,309.91,310.00,0.09,0.03%,5.72,1.15,"1,095,254",645.0,199993.0
-PAEL,Pak Elektron Limited,34.06,33.86,-0.20,-0.59%,0.49,-2.02,"549,991",508.0,17201.0
-POL,Pakistan Oilfields Limited,769.91,760.00,-9.91,-1.29%,2.82,-25.58,"210,003",130.0,98787.0
-PPL,Pakistan Petroleum Limited,220.29,219.48,-0.81,-0.37%,4.2,-10.77,"1,212,113",670.0,146944.0
-PSO,Pakistan State Oil Company Limited,355.86,360.04,4.18,1.18%,2.42,19.48,"3,477,750",235.0,84515.0
-PTC,Pakistan Telecommunication Company Ltd,60.24,60.32,0.08,0.13%,1.02,0.94,"944,116",593.0,35790.0
-SAZEWXD,Sazgar Engineering Works Limited,"1,626.80","1,593.55",-33.25,-2.04%,0.96,-13.97,"274,542",21.0,33713.0
-SEARL,The Searle Company Limited,78.32,78.26,-0.06,-0.08%,0.66,-0.35,"387,018",294.0,23017.0
-SNGP,Sui Northern Gas Pipelines Limited,90.99,91.40,0.41,0.45%,0.66,2.07,"809,318",254.0,23187.0
-SYS,Systems Limited,117.96,117.30,-0.66,-0.56%,3.21,-12.55,"374,789",958.0,112340.0
-UBL,United Bank Limited,424.23,421.73,-2.50,-0.59%,10.57,-43.51,"177,514",876.0,369641.0
+ATRL,Attock Refinery Limited,835.72,825.8,-9.92,-1.19%,1.04,-5.59,26241,43,35217
+BAFL,Bank Alfalah Limited,58.46,58.55,0.09,0.15%,2.46,1.69,3452,1419,83109
+BOP,The Bank of Punjab,27.92,27.8,-0.12,-0.43%,1.14,-2.19,288176,1382,38425
+DGKC,D.G. Khan Cement Company Limited,191.1,191.1,0.0,0.00%,1.24,0.0,14316,219,41862
+EFERT,Engro Fertilizers Limited,222.44,221.2,-1.24,-0.56%,3.93,-9.85,48802,601,132916
+ENGROH,Engro Holdings Limited,298.27,297.78,-0.49,-0.16%,7.95,-5.85,17988,903,268947
+FATIMA,Fatima Fertilizer Company Limited,145.22,145.5,0.28,0.19%,1.35,1.17,28529,315,45833
+FCCL,Fauji Cement Company Limited,57.21,57.0,-0.21,-0.37%,1.45,-2.38,193749,858,48934
+FFC,Fauji Fertilizer Company Limited,576.54,576.2,-0.34,-0.06%,13.48,-3.56,19499,791,456041
+HBL,Habib Bank Limited,285.12,285.4,0.28,0.10%,4.95,2.17,17766,587,167456
+HUBC,The Hub Power Company Limited,206.79,206.55,-0.24,-0.12%,5.94,-3.09,59233,973,200945
+KEL,K-Electric Limited,5.45,5.39,-0.06,-1.10%,0.44,-2.19,208933,2762,14885
+LUCK,Lucky Cement Limited,405.62,406.45,0.83,0.21%,5.28,4.82,17254,440,178635
+MARI,Mari Energies Limited,669.18,663.2,-5.98,-0.89%,4.71,-18.98,32974,240,159251
+MCB,MCB Bank Limited,382.95,381.5,-1.45,-0.38%,4.68,-7.95,1463,415,158235
+MEBL,Meezan Bank Limited,532.8,535.8,3.0,0.56%,7.15,17.92,24896,452,242061
+MLCF,Maple Leaf Cement Factory Limited,98.64,98.22,-0.42,-0.43%,1.37,-2.62,332024,471,46301
+NBP,National Bank of Pakistan,176.02,175.1,-0.92,-0.52%,2.64,-6.21,60605,510,89340
+NRL,National Refinery Limited,406.54,400.0,-6.54,-1.61%,0.45,-3.31,100889,38,15326
+OGDC,Oil & Gas Development Company Limited,275.75,274.01,-1.74,-0.63%,5.22,-14.84,236997,645,176775
+PAEL,Pak Elektron Limited,28.47,28.39,-0.08,-0.28%,0.43,-0.54,132374,508,14422
+POL,Pakistan Oilfields Limited,672.45,673.89,1.44,0.21%,2.59,2.47,10351,130,87594
+PPL,Pakistan Petroleum Limited,195.99,194.49,-1.5,-0.76%,3.85,-13.28,240786,670,130231
+PSO,Pakistan State Oil Company Limited,343.14,343.49,0.35,0.10%,2.38,1.09,79375,235,80630
+PTC,Pakistan Telecommunication Company Ltd,41.0,41.25,0.25,0.61%,0.72,1.96,31886,593,24475
+SAZEW,Sazgar Engineering Works Limited,1260.68,1262.02,1.34,0.11%,0.79,0.37,9839,21,26699
+SEARL,The Searle Company Limited,73.75,73.3,-0.45,-0.61%,0.64,-1.75,18738,294,21558
+SNGP,Sui Northern Gas Pipelines Limited,80.12,79.9,-0.22,-0.27%,0.6,-0.74,11183,254,20270
+SYS,Systems Limited,115.97,114.99,-0.98,-0.84%,3.38,-12.89,48755,995,114431
+UBL,United Bank Limited,300.58,300.5,-0.08,-0.03%,7.78,-0.93,175340,876,263384

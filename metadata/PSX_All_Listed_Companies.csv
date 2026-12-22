@@ -6,7 +6,7 @@ BAFLTFC9,Bank Alfalah Limited,BILLS AND BONDS,False,True,False
 BAHLTFC10,BANK AL HABIB LTD. (10TH ISSUE),BILLS AND BONDS,False,True,False
 BAHLTFC9,Bank Al-Habib(TFC9,BILLS AND BONDS,False,True,False
 BIPLSC,Bank IslamiSC,BILLS AND BONDS,False,True,False
-BIPLSC2,BankIslami Pakistan Ltd,BILLS AND BONDS,False,True,False
+BIPLSC2,BankIslami SC II,BILLS AND BONDS,False,True,False
 BOPTFC2,Bank Of Punjab(TFC,BILLS AND BONDS,False,True,False
 FABLSC,Faysal Bank Sukuk,BILLS AND BONDS,False,True,False
 HBLTFC2,Habib Bank(TFC2),BILLS AND BONDS,False,True,False
@@ -14,6 +14,7 @@ HBLTFC3,Habib Bank (TFC3),BILLS AND BONDS,False,True,False
 JSBLTFC2,JS Bank Ltd(TFC2),BILLS AND BONDS,False,True,False
 JSBLTFC3,JS Bank(TFC),BILLS AND BONDS,False,True,False
 JSBLTFC4,JS BANK (TFC),BILLS AND BONDS,False,True,False
+JSBLTFC5,JS Bank TFC 2026,BILLS AND BONDS,False,True,False
 KELSC5,K-Electric(Sukuk5),BILLS AND BONDS,False,True,False
 KELSC6,K-Electric LtdSC6,BILLS AND BONDS,False,True,False
 KELSTSC,KEL Short Term Sukuk,BILLS AND BONDS,False,True,False
@@ -24,20 +25,22 @@ MUGHALSTSC,Mughal Iron Short Term Sukuk,BILLS AND BONDS,False,True,False
 P01GHS020927,1 Yr Dis GoP Hybrid Sukuk Mat-02-Sep-27,BILLS AND BONDS,False,True,False
 P01GHS050827,1 Yr Dis GoP Hybrid Sukuk Mat-05-Aug-27,BILLS AND BONDS,False,True,False
 P01GHS080727,1 Yr Dis GoP Hybrid Sukuk Mat-08-Jul-27,BILLS AND BONDS,False,True,False
+P01GHS091227,1-Year GoP Hybrid Sukuk Mat-09-Dec-27,BILLS AND BONDS,False,True,False
 P01GHS100627,1 Yr Dis GoP Hybrid Sukuk Mat-10-Jun-27,BILLS AND BONDS,False,True,False
+P01GHS111127,1 Yr Dis GoP Hybrid Sukuk Mat-11-Nov-27,BILLS AND BONDS,False,True,False
 P01GHS130527,1 Yr DIS GoP Hybrid Sukuk Mat-13-May-27,BILLS AND BONDS,False,True,False
+P01GHS141027,1 Yr Dis GoP Hybrid Sukuk Mat-14-Oct-27,BILLS AND BONDS,False,True,False
 P01GHS150427,1 Yr DIS GoP Hybrid Sukuk Mat-15-Apr-27,BILLS AND BONDS,False,True,False
 P01GHS160927,1-Yr Dis GoP Hybrid Sukuk Mat-16-Sep-27,BILLS AND BONDS,False,True,False
 P01GHS190827,1 Yr Dis GoP Hybrid Sukuk Mat-19-Aug-27,BILLS AND BONDS,False,True,False
 P01GHS200527,1 Yr Dis GoP Hybrid Sukuk Mat -20-May-27,BILLS AND BONDS,False,True,False
 P01GHS220727,1 Yr Dis GoP Hybrid Sukuk Mat-22-Jul-27,BILLS AND BONDS,False,True,False
 P01GHS230627,1 Yr Dis GoP Hybrid Sukuk Mat-23-Jun-27,BILLS AND BONDS,False,True,False
+P01GHS251127,1 Yr Dis GoP Hybrid Sukuk Mat-25-Nov-27,BILLS AND BONDS,False,True,False
+P01GHS281027,1-Yr DIS GoP Hybrid Sukuk Mat-28-Oct-27,BILLS AND BONDS,False,True,False
 P01GHS290427,1 Yr DIS GoP Hybrid Sukuk Mat-29-Apr-27,BILLS AND BONDS,False,True,False
 P01GHS300927,1 Yr GoP Hybrid Sukuk Mat-30-Sep-27,BILLS AND BONDS,False,True,False
 P01GIS080227,1 Year GIS Discounted Mat - 08-Feb-27,BILLS AND BONDS,False,True,False
-P01GIS101226,1 Year GIS Discounted Mat- 10-Dec-26,BILLS AND BONDS,False,True,False
-P01GIS131126,1 Year GIS Discounted Mat 13-11-26,BILLS AND BONDS,False,True,False
-P01GIS141026,1 Year GIS Discounted Mat - 14-Oct-26,BILLS AND BONDS,False,True,False
 P01GIS210127,1 Year GIS Discounted Mat - 21-Jan-27,BILLS AND BONDS,False,True,False
 P01GIS250327,1 Year GIS Discounted Mat - 25-Mar-27,BILLS AND BONDS,False,True,False
 P02PFL031026,2 Year PIB Floater - Mat.03-Oct-26,BILLS AND BONDS,False,True,False
@@ -51,9 +54,11 @@ P02PIB200926,2-Year PIB Fixed Mat.Date 20-09-26,BILLS AND BONDS,False,True,False
 P03FRR020528,3 Year Fixed Rental Rate Mat.02-05-2028,BILLS AND BONDS,False,True,False
 P03FRR050829,3 Yr FRR GoP Hybrid Sukuk Mat- 05-Aug-29,BILLS AND BONDS,False,True,False
 P03FRR070328,3 Year Fixed Rental Rate Mat.07-03-28,BILLS AND BONDS,False,True,False
+P03FRR081029,3 Yr FRR GoP Hybrid Sukuk Mat- 08-Oct-29,BILLS AND BONDS,False,True,False
 P03FRR090128,3 Year Fixed Rental Rate Mat.09-01-28,BILLS AND BONDS,False,True,False
 P03FRR100527,3 Year Fixed Rental Rate - Mat.10-May-27,BILLS AND BONDS,False,True,False
 P03FRR141128,3 Year Fixed Rental Rate Mat 14-11-28,BILLS AND BONDS,False,True,False
+P03FRR171229,3 Yr FRR GoP Hybrid Sukuk Mat-17-Dec-29,BILLS AND BONDS,False,True,False
 P03FRR180629,3 Yr FRR GoP Hybrid Sukuk Mat- 18-Jun-29,BILLS AND BONDS,False,True,False
 P03FRR180927,3 Year Fixed Rental Rate Mat. 18-09-27,BILLS AND BONDS,False,True,False
 P03FRR211027,3 Year Fixed Rental Rate Mat.21-10-27,BILLS AND BONDS,False,True,False
@@ -62,12 +67,12 @@ P03FRR240127,3 Year Fixed Rental Rate-Mat. 24-Jan-27,BILLS AND BONDS,False,True,
 P03FRR280627,3 Year Fixed Rental Rate - Mat.28-Jun-27,BILLS AND BONDS,False,True,False
 P03FRR300528,3 Year Fixed Rental Rate Mat. 30-05-2028,BILLS AND BONDS,False,True,False
 P03FRR300928,3 Year Fixed Rental Rate Mat.30-09-2028,BILLS AND BONDS,False,True,False
-P03GHS101226,3-Month Dis Hybrid Sukuk Mat-10-Dec-26,BILLS AND BONDS,False,True,False
-P03GHS121126,3-Month Dis Hybrid Sukuk Mat-12-Nov-26,BILLS AND BONDS,False,True,False
-P03GHS151026,3 Month Dis Hybrid Sukuk Mat-15-Oct-26,BILLS AND BONDS,False,True,False
+P03GHS040227,3-Month Dis Hybrid Sukuk Mat-04-Feb-27,BILLS AND BONDS,False,True,False
+P03GHS040327,3-Month Dis Hybrid Sukuk Mat-04-Mar-27,BILLS AND BONDS,False,True,False
+P03GHS070127,3-Month Dis Hybrid Sukuk Mat-07-Jan-27,BILLS AND BONDS,False,True,False
+P03GHS180227,3-Month Dis Hybrid Sukuk Mat-18-Feb-27,BILLS AND BONDS,False,True,False
+P03GHS210127,3-Month Dis Hybrid Sukuk Mat-21-Jan-27,BILLS AND BONDS,False,True,False
 P03GHS241226,3-Month Dis Hybrid Sukuk Mat-24-Dec-26,BILLS AND BONDS,False,True,False
-P03GHS261126,3-Month Dis Hybrid Sukuk Mat-26-Nov-26,BILLS AND BONDS,False,True,False
-P03GHS291026,3 Month Dis Hybrid Sukuk Mat-29-Oct-26,BILLS AND BONDS,False,True,False
 P03GVR190528,3 Yr Green Variable Rate - Mat.19-05-28,BILLS AND BONDS,False,True,False
 P03PFL070227,3 Year PIB Floater - Mat.07-Feb-27,BILLS AND BONDS,False,True,False
 P03PFL191026,P03PFL191026,BILLS AND BONDS,False,True,False
@@ -86,9 +91,11 @@ P03VRR240127,3 Yr Variable Rental Rate -Mat.24-Jan-27,BILLS AND BONDS,False,True
 P03VRR280627,3 Yr Variable Rental Rate -Mat.28-Jun-27,BILLS AND BONDS,False,True,False
 P05FRR050831,5 Yr FRR GoP Hybrid Sukuk Mat- 05-Aug-31,BILLS AND BONDS,False,True,False
 P05FRR070330,5 Yr Fixed Rental Rate - Mat. 07-Mar-30,BILLS AND BONDS,False,True,False
+P05FRR081031,5 Yr FRR GoP Hybrid Sukuk Mat- 08-Oct-31,BILLS AND BONDS,False,True,False
 P05FRR090130,5 Yr Fixed Rental Rate - Mat. 09-Jan-30,BILLS AND BONDS,False,True,False
 P05FRR100529,5 Yr Fixed Rental Rate -Mat. 10-May-29,BILLS AND BONDS,False,True,False
 P05FRR141130,5 Year Fixed Rental Rate Mat 14-11-30,BILLS AND BONDS,False,True,False
+P05FRR171231,5 Yr FRR GoP Hybrid Sukuk Mat-17-Dec-31,BILLS AND BONDS,False,True,False
 P05FRR180631,5 Yr FRR GoP Hybrid Sukuk Mat- 18-Jun-31,BILLS AND BONDS,False,True,False
 P05FRR180929,5 Yr Fixed Rental Rate Mat. 18-09-29,BILLS AND BONDS,False,True,False
 P05FRR211029,5 Yr Fixed Rental Rate - Mat. 21-Oct-29,BILLS AND BONDS,False,True,False
@@ -132,9 +139,16 @@ P05VRR300530,5 Yr Variable Rental Rate - Mat.30-05-30,BILLS AND BONDS,False,True
 P06GHS010427,6-Month Dis Hybrid Sukuk Mat-01-Apr-27,BILLS AND BONDS,False,True,False
 P06GHS040227,6 Month Dis Hybrid Sukuk Mat-04-Feb-27,BILLS AND BONDS,False,True,False
 P06GHS040327,6-Month Dis Hybrid Sukuk Mat-04-Mar-27,BILLS AND BONDS,False,True,False
+P06GHS100627,6-Month Dis Hybrid Sukuk Mat-10-Jun-27,BILLS AND BONDS,False,True,False
+P06GHS130527,6-Month Dis Hybrid Sukuk Mat-13-May-27,BILLS AND BONDS,False,True,False
+P06GHS150427,6-Month Dis Hybrid Sukuk Mat-15-Apr-27,BILLS AND BONDS,False,True,False
 P06GHS180227,6 Month Dis Hybrid Sukuk Mat-18-Feb-27,BILLS AND BONDS,False,True,False
 P06GHS210127,6 Month Dis Hybrid Sukuk Mat-21-Jan-27,BILLS AND BONDS,False,True,False
+P06GHS270527,6-Month Dis Hybrid Sukuk Mat-27-May-27,BILLS AND BONDS,False,True,False
+P06GHS290427,6-Month Dis Hybrid Sukuk Mat-29-Apr-27,BILLS AND BONDS,False,True,False
+P07FRR171233,7 Yr FRR GoP Hybrid Sukuk Mat-17-Dec-33,BILLS AND BONDS,False,True,False
 P10FRR090135,10 Year Fixed Rental Rate Mat. 09-01-35,BILLS AND BONDS,False,True,False
+P10FRR171236,10 Yr FRR GoP Hybrid Sukuk Mat-17-Dec-36,BILLS AND BONDS,False,True,False
 P10FRR180934,10 Year Fixed Rental Rate Mat. 18-09-34,BILLS AND BONDS,False,True,False
 P10FRR211034,10 Year Fixed Rental Rate Mat. 21-10-34,BILLS AND BONDS,False,True,False
 P10FRZ050836,10 Year FRR Zero Coupon Mat 05-Aug-36,BILLS AND BONDS,False,True,False
@@ -183,6 +197,7 @@ P10VRR020535,10 Yr Variable Rental Rate -Mat.02-05-35,BILLS AND BONDS,False,True
 P10VRR070335,10 Yr Variable Rental Rate -Mat.07-03-35,BILLS AND BONDS,False,True,False
 P10VRR090135,10 Yr Variable Rental Rate -Mat.09-01-35,BILLS AND BONDS,False,True,False
 P10VRR111235,10 Yr Variable Rental Rate Mat 11-Dec-35,BILLS AND BONDS,False,True,False
+P10VRR151036,10 Yr VRR GoP Hybrid Sukuk Mat-15-Oct-36,BILLS AND BONDS,False,True,False
 P10VRR160436,10 Yr VRR GoP Hybrid Sukuk Mat-16-Apr-36,BILLS AND BONDS,False,True,False
 P10VRR180934,10 Yr Variable Rental Rate -Mat.18-09-34,BILLS AND BONDS,False,True,False
 P10VRR211034,10 Yr Variable Rental Rate -Mat.21-10-34,BILLS AND BONDS,False,True,False
@@ -190,6 +205,7 @@ P10VRR220136,10 Yr Variable Rental Rate Mat-22-Jan-36,BILLS AND BONDS,False,True
 P10VRR230736,10 Yr VRR GoP Hybrid Sukuk Mat-23-Jul-36,BILLS AND BONDS,False,True,False
 P10VRR300535,10 Yr Variable Rental Rate-Mat.30-05-35,BILLS AND BONDS,False,True,False
 P10VRR300935,10Year Variable Rental Rate Mat.30-09-35,BILLS AND BONDS,False,True,False
+P12TB251127,12-Month Treasury Bill Mat - 25-Nov-27,BILLS AND BONDS,False,True,False
 P15PIB050841,15 Year FRR zero Coupon Mat -05-Aug-41,BILLS AND BONDS,False,True,False
 P15PIB150141,15 Year FRR Zero Coupon Mat 15-Jan-41,BILLS AND BONDS,False,True,False
 P15PIB160435,15 Year PIB Fixed - Mat.16-Apr-35,BILLS AND BONDS,False,True,False
@@ -202,17 +218,27 @@ PFSLTFC,Parwaz Green Bond TFC,BILLS AND BONDS,False,True,False
 PK01TB011026,1-Month Treasury Bill Mat - 01-Oct-26,BILLS AND BONDS,False,True,False
 PK01TB030926,1-Month Treasury Bills - 03-Sep-26,BILLS AND BONDS,False,True,False
 PK01TB060826,1 Month Treasury Bill Mat - 06-Aug-26,BILLS AND BONDS,False,True,False
+PK01TB070127,1-Month Treasury Bill Mat - 07-Jan-27,BILLS AND BONDS,False,True,False
+PK01TB101226,1-Month Treasury Bill Mat - 10-Dec-26,BILLS AND BONDS,False,True,False
+PK01TB121126,1-Month Treasury Bills - 12-Nov-26,BILLS AND BONDS,False,True,False
 PK01TB170926,1-Month Treasury Bills- 17-Sep-26,BILLS AND BONDS,False,True,False
 PK01TB200826,1 Month Treasury Bill Mat - 20-Aug-26,BILLS AND BONDS,False,True,False
+PK01TB241226,1-Month Treasury Bill Mat 24-Nov-26,BILLS AND BONDS,False,True,False
+PK01TB261126,1-Month Treasury Bill Mat - 26-Nov-26,BILLS AND BONDS,False,True,False
 PK01TB291026,1 Month Treasury Bills - 29-Oct-26,BILLS AND BONDS,False,True,False
 PK03TB011026,3 Month Treasury Bill Mat 01-Oct-26,BILLS AND BONDS,False,True,False
 PK03TB030926,3 Month Treasury Bill Mat - 03-Sep-26,BILLS AND BONDS,False,True,False
+PK03TB040227,3-Month Treasury Bill Mat - 04-Feb-27,BILLS AND BONDS,False,True,False
+PK03TB040327,3-Month Treasury Bill Mat - 04-Mar-27,BILLS AND BONDS,False,True,False
 PK03TB060826,3 Month Treasury Bill Mat - 06-Aug-26,BILLS AND BONDS,False,True,False
+PK03TB070127,3-Month Treasury Bills - 07-Jan-27,BILLS AND BONDS,False,True,False
 PK03TB101226,3-Month Treasury Bills - 10-Dec-26,BILLS AND BONDS,False,True,False
 PK03TB121126,3-Month Treasury Bills- 12-Nov-26,BILLS AND BONDS,False,True,False
 PK03TB151026,3 Month Treasury Bill Mat - 15-Oct-26,BILLS AND BONDS,False,True,False
 PK03TB170926,3 MOnth Treasury Bill - Mat - 17-Sep-26,BILLS AND BONDS,False,True,False
+PK03TB180227,3-Month Treasury Bill Mat - 18-Feb-27,BILLS AND BONDS,False,True,False
 PK03TB200826,3 Month Treasury Bill Mat - 20-Aug-26,BILLS AND BONDS,False,True,False
+PK03TB210127,-Month Treasury Bill Mat - 21-Jan-27,BILLS AND BONDS,False,True,False
 PK03TB241226,3 Month Treasury Bills - 24-Dec-26,BILLS AND BONDS,False,True,False
 PK03TB261126,3-Month Treasury Bill Mat - 04-Sep-26,BILLS AND BONDS,False,True,False
 PK03TB291026,3-Month Treasury Bills - 29-Oct-26,BILLS AND BONDS,False,True,False
@@ -223,14 +249,19 @@ PK06TB040227,6-Month Treasury Bills - 04-Feb-27,BILLS AND BONDS,False,True,False
 PK06TB040327,6-Month Treasury Bill Mat - 04-Mar-27,BILLS AND BONDS,False,True,False
 PK06TB060826,6 Months Treasury Bills Mat - 06-Aug-26,BILLS AND BONDS,False,True,False
 PK06TB070127,6 Month Treasury Bill Mat 07-Jan-27,BILLS AND BONDS,False,True,False
+PK06TB100627,6-Month Treasury Bill Mat - 10-Jun-27,BILLS AND BONDS,False,True,False
 PK06TB101226,6 Month Treasury Bill Mat - 10-Dec-26,BILLS AND BONDS,False,True,False
 PK06TB121126,6 Month Treasury Bill Mat - 12-Nov-26,BILLS AND BONDS,False,True,False
+PK06TB130527,6-Month Treasury Bill Mat - 13-May-27,BILLS AND BONDS,False,True,False
+PK06TB150427,6-Month Treasury Bills - 15-Apr-27,BILLS AND BONDS,False,True,False
 PK06TB151026,6-Month Treasury Bills - 15-Oct-26,BILLS AND BONDS,False,True,False
 PK06TB180227,6-Month Treasury Bills- 18-Feb-27,BILLS AND BONDS,False,True,False
 PK06TB180327,6-Month Treasury Bills - 18-Mar-27,BILLS AND BONDS,False,True,False
 PK06TB200826,6 Month Treasury Bills Mat - 20-Aug-26,BILLS AND BONDS,False,True,False
 PK06TB241226,6 Month Treasury Bill - Mat - 24-Dec-26,BILLS AND BONDS,False,True,False
 PK06TB261126,6 Month Treasury Bill Mat - 26-Nov-26,BILLS AND BONDS,False,True,False
+PK06TB270527,6-Month Treasury Bill Mat - 27-May-27,BILLS AND BONDS,False,True,False
+PK06TB290427,6-Month Treasury Bill Mat - 29-Apr-27,BILLS AND BONDS,False,True,False
 PK06TB291026,6 Month Treasury Bills Mat - 29-Oct-26,BILLS AND BONDS,False,True,False
 PK12TB010427,12-Month Treasury Bills Mat 1-Apr-27,BILLS AND BONDS,False,True,False
 PK12TB011026,12-Month Treasury Bill Mat - 01-10-26,BILLS AND BONDS,False,True,False
@@ -242,10 +273,13 @@ PK12TB050827,12-Month Treasury Bills - 05-Aug-27,BILLS AND BONDS,False,True,Fals
 PK12TB060826,12 Month Treasury Bills -06-Aug-26,BILLS AND BONDS,False,True,False
 PK12TB070127,12 Month Treasury Bills Mat - 07-Jan-27,BILLS AND BONDS,False,True,False
 PK12TB080727,12 Month Treasury Bill Mat 08-Jul-27,BILLS AND BONDS,False,True,False
+PK12TB091227,12-Month Treasury Bill Mat - 09-Dec-27,BILLS AND BONDS,False,True,False
 PK12TB100627,12 Month Treasury Bill Mat - 10-Jun-27,BILLS AND BONDS,False,True,False
 PK12TB101226,12 Months Treasury Bills Mat - 11-Dec-26,BILLS AND BONDS,False,True,False
+PK12TB111127,12-Month Treasury Bill Mat - 11-Nov-27,BILLS AND BONDS,False,True,False
 PK12TB121126,12 Month Treasury Bills Mat - 12-Nov-26,BILLS AND BONDS,False,True,False
 PK12TB130527,12 Month Treasury Bill Mat - 13-May-27,BILLS AND BONDS,False,True,False
+PK12TB141027,12-Month Treasury Bills - 14-Oct-27,BILLS AND BONDS,False,True,False
 PK12TB150427,12 Month Treasury Bills - 15-Apr-27,BILLS AND BONDS,False,True,False
 PK12TB151026,12 Month Treasury Bills Mat- 15-10-26,BILLS AND BONDS,False,True,False
 PK12TB160927,12-Month Treasury Bills - 16-Sep-27,BILLS AND BONDS,False,True,False
@@ -259,6 +293,7 @@ PK12TB240627,12 Month Treasury Bill - Mat - 24-Jun-27,BILLS AND BONDS,False,True
 PK12TB241226,12 Month Treasuy Bills Mat 24-Dec-26,BILLS AND BONDS,False,True,False
 PK12TB261126,12 Months Treasury Bills Mat - 26-nov-26,BILLS AND BONDS,False,True,False
 PK12TB270527,12 Month Treasury Bill Mat - 27-May-27,BILLS AND BONDS,False,True,False
+PK12TB281027,12-Month Treasury Bill Mat - 28-Oct-27,BILLS AND BONDS,False,True,False
 PK12TB290427,12 Month Treasury Bills Mat - 29-Apr-27,BILLS AND BONDS,False,True,False
 PK12TB291026,12 Month Treasury Bills Mat - 29-Oct-26,BILLS AND BONDS,False,True,False
 PK12TB300927,12 Month Treasury Bills - 30-Sep-27,BILLS AND BONDS,False,True,False
@@ -278,6 +313,7 @@ AABS,Al-Abbas Sugar Mills Limited,SUGAR & ALLIED INDUSTRIES,False,False,False
 AAL,Agro Allianz Limited,TEXTILE SPINNING,False,False,False
 AASM,Al-Abid Silk Mills Limited,SYNTHETIC & RAYON,False,False,False
 AATM,Ali Asghar Textile Mills Limited,TEXTILE SPINNING,False,False,False
+ABHI,ABHI Microfinance Bank Limited,INV. BANKS / INV. COS. / SECURITIES COS.,False,False,False
 ABL,Allied Bank Limited,COMMERCIAL BANKS,False,False,False
 ABOT,Abbott Laboratories (Pakistan) Limited,PHARMACEUTICALS,False,False,False
 ABSON,Abson Industries Limited,"PAPER, BOARD & PACKAGING",False,False,False
@@ -333,6 +369,7 @@ ASC,Al Shaheer Corporation Limited,FOOD & PERSONAL CARE PRODUCTS,False,False,Fal
 ASCR1,AL-Shaheer (R),,False,False,False
 ASHT,Ashfaq Textile Mills Limited,TEXTILE WEAVING,False,False,False
 ASIC,Asia Insurance Company Limited,INSURANCE,False,False,False
+ASICR2,Asia Insurance Company Limited Right,INSURANCE,False,False,False
 ASL,Aisha Steel Mills Limited,ENGINEERING,False,False,False
 ASLCPS,Aisha Steel Convt (Pref) Right,ENGINEERING,False,False,False
 ASLPS,Aisha Steel Convertible (Pref),ENGINEERING,False,False,False
@@ -354,6 +391,7 @@ BAFL,Bank Alfalah Limited,COMMERCIAL BANKS,False,False,False
 BAFS,Baba Farid Sugar Mills Limited,SUGAR & ALLIED INDUSTRIES,False,False,False
 BAHL,Bank AL Habib Limited,COMMERCIAL BANKS,False,False,False
 BAPL,Bawany Air Products Limited,CHEMICAL,False,False,False
+BAPLR1,Bawany Air Products LimitedRight,CHEMICAL,False,False,False
 BATA,Bata Pakistan Limited,LEATHER & TANNERIES,False,False,False
 BBFL,Big Bird Foods Limited,FOOD & PERSONAL CARE PRODUCTS,False,False,False
 BCL,Bolan Castings Limited,ENGINEERING,False,False,False
@@ -392,6 +430,7 @@ CASH,Calcorp Limited,INV. BANKS / INV. COS. / SECURITIES COS.,False,False,False
 CCM,Crescent Cotton Mills Limited,TEXTILE SPINNING,False,False,False
 CECL,Climax Engineering Company Limited,CABLE & ELECTRICAL GOODS,False,False,False
 CENI,Century Insurance Company Limited,INSURANCE,False,False,False
+CENIR,Century Insurance Company Limited Right,INSURANCE,False,False,False
 CEPB,Century Paper & Board Mills Limited,"PAPER, BOARD & PACKAGING",False,False,False
 CFL,Crescent Fibres Limited,TEXTILE SPINNING,False,False,False
 CHAS,Chashma Sugar Mills Limited,SUGAR & ALLIED INDUSTRIES,False,False,False
@@ -415,6 +454,7 @@ CSIL,Crescent Star Insurance Limited,INSURANCE,False,False,False
 CSILR3,Crescent Star Insurance Limited (Right),INSURANCE,False,False,False
 CSM,Cresent Standard Modaraba,MODARABAS,False,False,False
 CTM,Colony Textile Mills Limited,TEXTILE SPINNING,False,False,False
+CWHC,Crestwell Healthcare Limited,PHARMACEUTICALS,False,False,False
 CWSM,Chakwal Spinning Mills Limited,TEXTILE SPINNING,False,False,False
 CYAN,Cyan Limited,INV. BANKS / INV. COS. / SECURITIES COS.,False,False,False
 DAAG,Data Agro Limited,CHEMICAL,False,False,False
@@ -645,10 +685,11 @@ ISHT,Ishtiaq Textile Mills Limited,TEXTILE SPINNING,False,False,False
 ISIL,Ismail Industries Limited,FOOD & PERSONAL CARE PRODUCTS,False,False,False
 ISL,International Steels Limited,ENGINEERING,False,False,False
 ISTM,Ishaq Textile Mills Limited,TEXTILE COMPOSITE,False,False,False
-ITANZ,Itanz Technologies Limited,TECHNOLOGY & COMMUNICATION,False,False,False
+ITANZ,iTANZ Technologies Limited,TECHNOLOGY & COMMUNICATION,False,False,False
 ITSL,Investec Securities Limited,INV. BANKS / INV. COS. / SECURITIES COS.,False,False,False
 ITTEFAQ,Ittefaq Iron Industries Limited,ENGINEERING,False,False,False
 JATM,J.A. Textile Mills Limited,TEXTILE SPINNING,False,False,False
+JAZZSURE,JazzSure Insurance Limited,INSURANCE,False,False,False
 JDMT,Janana De Malucho Textile Mills Limited,TEXTILE SPINNING,False,False,False
 JDWS,JDW Sugar Mills Limited,SUGAR & ALLIED INDUSTRIES,False,False,False
 JGICL,Jubilee General Insurance Company Ltd.,INSURANCE,False,False,False
@@ -664,6 +705,7 @@ JSCLR1,Jahangi Sidd(R),,False,False,False
 JSGBETF,JS Global Banking Sector(ETF),EXCHANGE TRADED FUNDS,True,False,False
 JSGCL,JS Global Capital Limited,INV. BANKS / INV. COS. / SECURITIES COS.,False,False,False
 JSIL,JS Investments Limited,INV. BANKS / INV. COS. / SECURITIES COS.,False,False,False
+JSKSE100ETF,JS KSE100 Exchange Traded Fund,EXCHANGE TRADED FUNDS,True,False,False
 JSMFETF,JS Momentum Factor Exchange Traded Fund,EXCHANGE TRADED FUNDS,True,False,False
 JSML,Jauharabad Sugar Mills Limited,SUGAR & ALLIED INDUSTRIES,False,False,False
 JSRR,JS Rental REIT,REAL ESTATE INVESTMENT TRUST,False,False,False
@@ -706,6 +748,7 @@ LPL,Lalpir Power Limited,POWER GENERATION & DISTRIBUTION,False,False,False
 LSECL,LSE Capital Limited.,INV. BANKS / INV. COS. / SECURITIES COS.,False,False,False
 LSECLR,LSE Capital Limited.(Right),INV. BANKS / INV. COS. / SECURITIES COS.,False,False,False
 LSEFSL,LSE Financial Services Limited.,INV. BANKS / INV. COS. / SECURITIES COS.,False,False,False
+LSEFSLR,LSE Financial Services Limited Right,INV. BANKS / INV. COS. / SECURITIES COS.,False,False,False
 LSEPL,LSE Proptech Limited,,False,False,False
 LSEVL,LSE Ventures Limited,INV. BANKS / INV. COS. / SECURITIES COS.,False,False,False
 LSEVLR,LSE Ventures Limited(RIGHT),INV. BANKS / INV. COS. / SECURITIES COS.,False,False,False
@@ -764,6 +807,7 @@ NCPL,Nishat Chunian Power Limited,POWER GENERATION & DISTRIBUTION,False,False,Fa
 NESTLE,Nestle Pakistan Limited,FOOD & PERSONAL CARE PRODUCTS,False,False,False
 NETSOL,NetSol Technologies Limited,TECHNOLOGY & COMMUNICATION,False,False,False
 NEXT,Next Capital Limited,INV. BANKS / INV. COS. / SECURITIES COS.,False,False,False
+NGLEL,Ningbo Green Light Energy Limited,POWER GENERATION & DISTRIBUTION,False,False,False
 NIB,NIB Bank Limited,COMMERCIAL BANKS,False,False,False
 NICL,Nimir Industrial Chemicals Limited,CHEMICAL,False,False,False
 NINA,Nina Industries Limited,TEXTILE COMPOSITE,False,False,False
@@ -773,6 +817,7 @@ NML,Nishat Mills Limited,TEXTILE COMPOSITE,False,False,False
 NNAR,Naya Nazimabad Apartment REIT,REAL ESTATE INVESTMENT TRUST,False,False,False
 NONS,Noon Sugar Mills Limited,SUGAR & ALLIED INDUSTRIES,False,False,False
 NORS,Noor Silk Mills Limited,SYNTHETIC & RAYON,False,False,False
+NOVENTRA,Noventra Limited,CHEMICAL,False,False,False
 NPL,Nishat Power Limited,POWER GENERATION & DISTRIBUTION,False,False,False
 NPSM,N. P. Spinning Mills Limited,TEXTILE SPINNING,False,False,False
 NRL,National Refinery Limited,REFINERY,False,False,False
@@ -822,6 +867,7 @@ PIF,PICIC Investment Fund,CLOSE - END MUTUAL FUND,False,False,False
 PIL,PICIC Insurance Limited,INSURANCE,False,False,False
 PIM,Popular Islamic Modaraba,MODARABAS,False,False,False
 PINL,Premier Insurance Limited,INSURANCE,False,False,False
+PINLR,Premier Insurance Limited (RIGHT),INSURANCE,False,False,False
 PIOC,Pioneer Cement Limited,CEMENT,False,False,False
 PKGI,The Pakistan General Insurance Co. Ltd.,INSURANCE,False,False,False
 PKGP,Pakgen Power Limited,POWER GENERATION & DISTRIBUTION,False,False,False
@@ -1017,6 +1063,7 @@ UNITYR1,Unity Foods(R),,False,False,False
 UPFL,Unilever Pakistan Foods Limited,FOOD & PERSONAL CARE PRODUCTS,False,False,False
 USMT,Usman Textile Mills Limited,TEXTILE COMPOSITE,False,False,False
 UVIC,The Universal Insurance Company Limited,INSURANCE,False,False,False
+UVICR1,The Universal Insurance Co. Ltd Right,INSURANCE,False,False,False
 WAFI,Wafi Energy Pakistan Limited,OIL & GAS MARKETING COMPANIES,False,False,False
 WAHDAT,Wahdat Poultry Farm Limited,FOOD & PERSONAL CARE PRODUCTS,False,False,False
 WAHN,Wah Noble Chemicals Limited,CHEMICAL,False,False,False
@@ -1032,6 +1079,7 @@ WYETH,Wyeth Pakistan Limited,PHARMACEUTICALS,False,False,False
 YOUW,Yousaf Weaving Mills Limited,TEXTILE WEAVING,False,False,False
 ZAHID,Zahidjee Textile Mills Limited,TEXTILE COMPOSITE,False,False,False
 ZAL,Zarea Limited,TECHNOLOGY & COMMUNICATION,False,False,False
+ZALR,Zarea Limited Right,TECHNOLOGY & COMMUNICATION,False,False,False
 ZELP,Zeal Pak Cement Factory Limited,CEMENT,False,False,False
 ZHCM,Zahur Cotton Mills Limited,TEXTILE COMPOSITE,False,False,False
 ZIL,ZIL Limited,FOOD & PERSONAL CARE PRODUCTS,False,False,False
