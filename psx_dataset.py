@@ -46,7 +46,7 @@ def load_stock(company_name: str) -> pd.DataFrame:
 
 def load_combined() -> pd.DataFrame:
     """
-    Directly loads the master KSE-100 dataset (all 105 companies, 239k+ rows) into pandas.
+    Directly loads the master KSE-100 dataset (all 106 ticker series, 244k+ rows) into pandas.
     """
     url = f"{RAW_BASE_URL}/combined/PSX_KSE100_Full_Historical_Daily.csv"
     print(f"Loading Master Combined Dataset from: {url}")
@@ -58,7 +58,7 @@ def load_combined() -> pd.DataFrame:
 
 def list_companies() -> pd.DataFrame:
     """
-    Returns the complete list of 105 available PSX companies and ticker symbols.
+    Returns the complete list of 106 available PSX ticker series and ticker symbols.
     """
     url = f"{RAW_BASE_URL}/metadata/PSX_Company_Name_To_Symbol_Mapping.csv"
     return pd.read_csv(url)
