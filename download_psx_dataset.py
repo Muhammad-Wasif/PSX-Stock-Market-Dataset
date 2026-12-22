@@ -10,12 +10,14 @@ Update behaviour (fixed 2026-12-22):
 - PSX only serves a rolling ~10-year window, so merging also preserves the
   oldest history that the source no longer returns.
 - Rows for the current (possibly intraday, incomplete) session are excluded;
-  only completed sessions are written. Re-running after market close adds them.
+  only completed sessions are written. Cutoff is Asia/Karachi time: today's
+  session counts as completed only from 17:00 PKT (after market close).
 - Overlapping dates take the fresh values, because a previous run may have
   captured the last day intraday as a partial snapshot.
 """
 import os, re, sys, time
-from datetime import date
+from datetime import datetime, time as dtime, timedelta
+from zoneinfo import ZoneInfo
 import pandas as pd
 import psxdata
 
@@ -46,7 +48,10 @@ def flag_anomalies(df):
 
 def main():
     print(f"=== PSX Historical Dataset Updater by {AUTHOR} ===")
-    today = pd.Timestamp(date.today())
+    now_pkt = datetime.now(ZoneInfo("Asia/Karachi"))
+    last_completed = now_pkt.date() if now_pkt.time() >= dtime(17, 0) else now_pkt.date() - timedelta(days=1)
+    cutoff = pd.Timestamp(last_completed)
+    print(f"Karachi time {now_pkt:%Y-%m-%d %H:%M}; including sessions up to {last_completed}")
     mapping_path = os.path.join(metadata_dir, "PSX_Company_Name_To_Symbol_Mapping.csv")
     if os.path.exists(mapping_path):
         m = pd.read_csv(mapping_path)
@@ -77,7 +82,7 @@ def main():
             if not old.empty: all_dfs.append(old.assign(date=old["date"].dt.strftime("%Y-%m-%d")))
             continue
         fresh = fresh.copy(); fresh["date"] = pd.to_datetime(fresh["date"])
-        fresh = fresh[fresh["date"] < today]  # completed sessions only
+        fresh = fresh[fresh["date"] <= cutoff]  # completed sessions only
         fresh.insert(0, "symbol", symbol); fresh.insert(0, "company_name", full_name)
         fresh = flag_anomalies(fresh)
         merged = pd.concat([old, fresh[COLUMNS]], ignore_index=True)
@@ -86,6 +91,9 @@ def main():
         merged.to_csv(csv_path, index=False); all_dfs.append(merged)
         print(f"[{i:03d}/{len(unique)}] {symbol}: {len(old)} -> {len(merged)} rows, latest {merged['date'].max()}")
         time.sleep(0.05)
+    if len(failures) > max(10, len(unique) // 5):
+        print(f"\nToo many fetch failures ({len(failures)}/{len(unique)}); refusing to publish a partial update.")
+        sys.exit(1)
     if all_dfs:
         combined = pd.concat(all_dfs, ignore_index=True)
         combined = combined[["symbol", "date", "open", "high", "low", "close", "volume", "is_anomaly"]].sort_values(["symbol", "date"])
